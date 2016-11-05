@@ -1,0 +1,1 @@
+Welcome to the Voltrex wiki! Here, you will find instructions on how to invite, use, or even host Voltrex!
